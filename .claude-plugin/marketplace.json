@@ -1,0 +1,5 @@
+{
+  "name": "ndr-statusline",
+  "owner": { "name": "leftclot" },
+  "plugins": [{ "name": "ndr-statusline", "source": "./desktop" }]
+}
