@@ -1,0 +1,15 @@
+{
+  "theme": "tokyo-night",
+  "mode": "dark",
+  "shape": "arrow",
+  "meter": "cells",
+  "icons": "emoji",
+  "colors": { "project": "", "git": "", "model": "", "cost": "", "strip": "", "text": "" },
+  "emoji": { "running": "", "waiting": "", "idle": "", "low": "", "mid": "", "high": "", "full": "" },
+  "show": {
+    "project": true, "git": true, "sync": false, "model": true, "effort": true,
+    "context": true, "tokens": true, "cache": true, "cacheHit": false, "lines": true,
+    "duration": false, "fiveHour": true, "forecast": false, "sevenDay": true,
+    "cost": true, "costRate": false
+  }
+}

@@ -89,10 +89,21 @@
           }
         ]
       }
+    ],
+    "StopFailure": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NonInteractive -NoProfile -File C:/Users/YOU/.claude/statusline-state.ps1"
+          }
+        ]
+      }
     ]
   },
   "statusLine": {
     "type": "command",
-    "command": "powershell -NonInteractive -NoProfile -File C:/Users/YOU/.claude/statusline-command.ps1"
+    "command": "powershell -NonInteractive -NoProfile -File C:/Users/YOU/.claude/statusline-command.ps1",
+    "refreshInterval": 5
   }
 }

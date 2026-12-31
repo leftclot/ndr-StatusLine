@@ -1,7 +1,7 @@
 {
   "name": "ndr-statusline",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": { "name": "leftclot" },
-  "description": "The Tokyo Night status line from VS Code, drawn above the prompt in the Claude desktop app.",
+  "description": "A customizable status line, drawn above the prompt in the Claude desktop app.",
   "types": "./types/index.d.ts"
 }
