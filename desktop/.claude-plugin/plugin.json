@@ -1,7 +1,7 @@
 {
   "name": "ndr-statusline",
   "version": "0.2.0",
-  "author": { "name": "leftclot" },
+  "author": { "name": "nondro" },
   "description": "A customizable status line, drawn above the prompt in the Claude desktop app.",
   "types": "./types/index.d.ts"
 }

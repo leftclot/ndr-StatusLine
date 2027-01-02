@@ -89,18 +89,18 @@ Turn any item on with `+` or off with `-` (`true` / `false` in VS Code).
 
 ## Install: desktop app
 
-Click **+** next to the prompt box, then **Plugins** > **Add marketplace**, enter `leftclot/ndr-StatusLine`, then **Add plugin**.
+Click **+** next to the prompt box, then **Plugins** > **Add marketplace**, enter `nondro/ndr-StatusLine`, then **Add plugin**.
 
 Or from a shell:
 
 ```
-claude plugin install ndr-statusline --marketplace leftclot/ndr-StatusLine
+claude plugin install ndr-statusline --marketplace nondro/ndr-StatusLine
 ```
 
 Or at the prompt of a terminal session:
 
 ```
-/plugin install ndr-statusline --marketplace leftclot/ndr-StatusLine
+/plugin install ndr-statusline --marketplace nondro/ndr-StatusLine
 ```
 
 Start a new session to see it. It draws only in the desktop app, so it can sit alongside the VS Code version. Lines changed count Claude's file edits since the mod loaded.
